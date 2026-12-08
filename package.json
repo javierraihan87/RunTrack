@@ -1,0 +1,17 @@
+{
+  "name": "runtrack-automation",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "serve": "http-server . -p 8080 -c-1 --silent",
+    "cy:open": "cypress open",
+    "cy:run": "cypress run",
+    "test": "start-server-and-test serve http://127.0.0.1:8080 cy:run",
+    "test:open": "start-server-and-test serve http://127.0.0.1:8080 cy:open"
+  },
+  "devDependencies": {
+    "cypress": "^15.4.0",
+    "http-server": "^14.1.1",
+    "start-server-and-test": "^2.0.0"
+  }
+}

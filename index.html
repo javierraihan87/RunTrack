@@ -102,7 +102,19 @@
         <label>Tanggal<input id="runDate" type="date" required></label>
         <label>Jarak (km)<input id="runDistance" type="number" min="0.1" step="0.01" required placeholder="5"></label>
         <label>Durasi (menit)<input id="runDuration" type="number" min="1" step="1" required placeholder="32"></label>
-        <label>Catatan<textarea id="runNote" maxlength="200" placeholder="Contoh: Easy run pagi"></textarea></label>
+        
+<label>Catatan<textarea id="runNote" maxlength="200" placeholder="Contoh: Easy run pagi"></textarea></label>
+
+<label>Teman Lari (opsional)
+  <input
+    id="runCompanions"
+    type="text"
+    maxlength="200"
+    placeholder="Contoh: Andi, Budi"
+  >
+</label>
+<p class="muted">Masukkan nama teman yang ikut berlari, pisahkan dengan koma. Kosongkan jika berlari sendiri.</p>
+
         <div class="calculated">Pace otomatis: <strong id="pacePreview">-</strong> min/km</div>
         <button class="primary" type="submit">Simpan Aktivitas</button>
         <p id="runMsg" class="message"></p>
