@@ -29,7 +29,7 @@ describe('TC-RT-001 - Autentikasi', () => {
     cy.get('#regPassword').type('1234567') // 7 karakter
     cy.get('#registerForm button[type=submit]').click()
 
-    cy.get('#regPassword:invalid').should('exist') // diblokir validasi minlength
+    cy.get('#registerMsg').should('contain.text', 'Password minimal 8 karakter') // pesan dari handler JS
     cy.get('#registerForm').should('be.visible')
     cy.window().then(win => {
       expect(JSON.parse(win.localStorage.getItem('runtrack_users'))).to.have.length(0)
